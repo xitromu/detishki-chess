@@ -1,0 +1,15 @@
+{
+  "title": "Детишки-шахматишки",
+  "subtitle": "Учимся шахматам играя",
+  "url": "xitromu.github.io/detishki-chess",
+  "poster": "poster.jpg",
+  "out": "out/Detishki_promo_720p.mp4",
+  "scenes": [
+    {"img": "shots/01_menu.jpg", "caption": "Четыре части: от фигур до пешечного боя"},
+    {"img": "shots/02_card.jpg", "caption": "Лягуха-Малюха объясняет каждую фигуру"},
+    {"img": "shots/03_board.jpg", "caption": "Нажимай на розовые кружочки"},
+    {"img": "shots/04_move.jpg", "caption": "Ладья собирает яйца крокодильчиков"},
+    {"img": "shots/05_foes.jpg", "caption": "Пешечный бой: выбери соперника"},
+    {"img": "shots/06_battle.jpg", "caption": "Сразись с ленивцами, зебрами и львами"}
+  ]
+}

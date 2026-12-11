@@ -25,7 +25,9 @@ C:\TST\python.exe -m http.server 8777 --bind 127.0.0.1
 ## Ссылки
 
 - Игра: https://xitromu.github.io/detishki-chess/
-- Релиз: https://github.com/xitromu/detishki-chess/releases
+- Последний релиз: https://github.com/xitromu/detishki-chess/releases/latest
+- Проморолик: https://xitromu.github.io/detishki-chess/promo/ · файл https://xitromu.github.io/detishki-chess/promo/out/Detishki_promo_720p.mp4
+- Постер: https://xitromu.github.io/detishki-chess/promo/poster.jpg
 
 ## Файлы
 
@@ -33,6 +35,7 @@ C:\TST\python.exe -m http.server 8777 --bind 127.0.0.1
 |---|---|
 | `index.html` | Вся игра: разметка, стили, логика, тексты, звук и сохранение |
 | `sw.js` | Офлайн-открытие страницы после первого визита |
+| `promo/` | Постер, снимки экрана, сборка ролика и сам ролик 720×1280 |
 
 ## Проверка
 
